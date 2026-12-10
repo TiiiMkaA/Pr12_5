@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Полное имя</string>
+
+    <string name="screen_title">Введите свои данные</string>
+    <string name="instruction">Укажите имя и фамилию</string>
+
+    <string name="first_name_hint">Имя</string>
+    <string name="last_name_hint">Фамилия</string>
+
+    <string name="button_show">Показать</string>
+    <string name="button_clear">Очистить</string>
+
+    <string name="result_placeholder">Здесь появится результат</string>
+    <string name="error_first_name">Введите имя</string>
+    <string name="error_last_name">Введите фамилию</string>
+
+    <string name="full_name_template">Полное имя: %1$s %2$s</string>
+</resources>
